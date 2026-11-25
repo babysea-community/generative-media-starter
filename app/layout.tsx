@@ -26,12 +26,6 @@ export const metadata: Metadata = {
     'creative-tools',
     'generative-ai',
     'generative-media',
-    'stripe',
-    'supabase',
-    'upstash',
-    'sentry',
-    'netlify',
-    'vercel',
   ],
   icons: {
     icon: [{ url: '/favicon.ico', type: 'image/x-icon' }],

@@ -68,7 +68,7 @@ Every check should pass before you ship a public demo.
 Set the app URL to the final domain:
 
 ```bash
-NEXT_PUBLIC_SITE_URL=https://your-app.example.com
+NEXT_PUBLIC_SITE_URL=https://your-domain.example.com
 ```
 
 For the BabySea demo, the value is:
@@ -93,13 +93,13 @@ When the final Netlify domain or custom domain is known, update these places:
 Production Stripe webhook endpoint:
 
 ```text
-https://your-app.example.com/api/stripe/webhook
+https://your-domain.example.com/api/stripe/webhook
 ```
 
 Supabase redirect URL pattern for link-based auth:
 
 ```text
-https://your-app.example.com/auth/callback
+https://your-domain.example.com/auth/callback
 ```
 
 ## 5. Verify production

@@ -54,7 +54,7 @@ The starter ships with Google OAuth through Supabase Auth. Add the deployed app
 URL to Supabase redirect URLs:
 
 ```text
-https://your-app.example.com/auth/callback
+https://your-domain.example.com/auth/callback
 ```
 
 If you switch to another OAuth provider, keep the same redirect pattern and

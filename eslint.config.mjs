@@ -46,7 +46,6 @@ export default [
     ignores: [
       '.next/**',
       '.pnpm-store/**',
-      'coverage/**',
       'node_modules/**',
       'next-env.d.ts',
       'lib/database.types.ts',

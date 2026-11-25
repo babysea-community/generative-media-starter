@@ -81,7 +81,6 @@ await runCheck('Standalone pnpm configuration', () => {
   }
 
   const pinnedDevDependencies = {
-    '@vitest/coverage-v8': '4.0.7',
     globals: '16.4.0',
     'typescript-eslint': '8.59.3',
     vitest: '4.0.7',

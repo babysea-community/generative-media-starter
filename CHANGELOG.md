@@ -18,7 +18,7 @@ All notable changes will be documented here. The format follows [Keep a Changelo
 ### Changed
 
 - Bumped the starter release metadata to `0.4.1` for the deploy-host expansion.
-- Standardized GitLab application security coverage with SAST-IaC, guarded Container Scanning, shared security variables, and license-compliance documentation.
+- Standardized GitLab application security with SAST-IaC, guarded Container Scanning, shared security variables, and license-compliance documentation.
 
 ### Notes
 
@@ -63,8 +63,8 @@ All notable changes will be documented here. The format follows [Keep a Changelo
 
 ### Added
 
-- Added a GitLab CI pipeline that mirrors BabyChain's verification, coverage, build, dependency audit, secret scanning, Code Quality, SAST, Dependency Scanning, and scheduled/manual DAST checks.
-- Added Cobertura coverage output and a CI-safe doctor mode so GitLab can validate the starter with placeholder environment values.
+- Added a GitLab CI pipeline that mirrors BabyChain's verification, build, dependency audit, secret scanning, Code Quality, SAST, Dependency Scanning, and scheduled/manual DAST checks.
+- Added Cobertura output and a CI-safe doctor mode so GitLab can validate the starter with placeholder environment values.
 
 ## [0.3.6] - 2026-05-23
 
@@ -128,7 +128,7 @@ All notable changes will be documented here. The format follows [Keep a Changelo
 ### Added
 
 - Added Sentry as optional `@sentry/nextjs` runtime initialization, browser/server instrumentation, no-DSN no-op behavior, source-map upload wrapper, Sentry config tests, and server-side generation error capture.
-- Added Sherin-style package validation guardrails: lint, coverage, production dependency audit, and gitleaks secret scan.
+- Added Sherin-style package validation guardrails: lint, production dependency audit, and gitleaks secret scan.
 
 ## [0.2.8] - 2026-05-21
 

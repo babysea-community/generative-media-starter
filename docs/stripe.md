@@ -64,7 +64,7 @@ Use test keys for development and live keys for production.
 Production endpoint:
 
 ```text
-https://your-app.example.com/api/stripe/webhook
+https://your-domain.example.com/api/stripe/webhook
 ```
 
 Events:

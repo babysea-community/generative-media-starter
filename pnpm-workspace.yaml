@@ -19,9 +19,9 @@ catalog:
   eslint: 10.0.1
   eslint-config-next: 16.2.9
   ignore: 7.0.5
-  lucide-react: 0.575.0
+  lucide-react: 1.22.0
   next: 16.2.6
-  prettier: 3.8.3
+  prettier: 3.9.4
   react: 19.2.4
   react-dom: 19.2.4
   stripe: 20.4.0

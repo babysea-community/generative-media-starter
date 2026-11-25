@@ -19,11 +19,7 @@
     "developer-tools",
     "creative-tools",
     "generative-ai",
-    "generative-media",
-    "stripe",
-    "supabase",
-    "upstash",
-    "sentry"
+    "generative-media"
   ],
   "engines": {
     "node": ">=24.14.0 <25"
@@ -45,7 +41,6 @@
     "supabase:typegen": "supabase gen types typescript --project-id $SUPABASE_PROJECT_REF --schema public > ./lib/database.types.ts",
     "test": "vitest",
     "test:run": "vitest run",
-    "test:coverage": "vitest run --coverage",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
@@ -72,7 +67,6 @@
     "@types/node": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
-    "@vitest/coverage-v8": "4.1.0",
     "babel-plugin-react-compiler": "catalog:",
     "eslint": "catalog:",
     "eslint-config-next": "catalog:",

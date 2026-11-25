@@ -2,13 +2,7 @@ type ClassDictionary = Record<string, boolean | null | undefined>;
 type ClassArray = ClassValue[];
 
 export type ClassValue =
-  | string
-  | number
-  | boolean
-  | null
-  | undefined
-  | ClassDictionary
-  | ClassArray;
+  string | number | boolean | null | undefined | ClassDictionary | ClassArray;
 
 export function cn(...inputs: ClassValue[]) {
   return inputs.map(toClassName).filter(Boolean).join(' ');

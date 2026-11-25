@@ -66,10 +66,10 @@ For local development:
 
 For production:
 
-| Setting       | Value                                        |
-| ------------- | -------------------------------------------- |
-| Site URL      | `https://your-app.example.com`               |
-| Redirect URLs | `https://your-app.example.com/auth/callback` |
+| Setting       | Value                                           |
+| ------------- | ----------------------------------------------- |
+| Site URL      | `https://your-domain.example.com`               |
+| Redirect URLs | `https://your-domain.example.com/auth/callback` |
 
 The redirect URL pattern is required for OAuth callbacks after Supabase completes
 the provider exchange.
@@ -77,7 +77,7 @@ the provider exchange.
 Google sign-in redirects through the starter's built-in OAuth callback route:
 
 ```text
-https://your-app.example.com/auth/callback
+https://your-domain.example.com/auth/callback
 ```
 
 Use the exact callback URL for the deployed app.
