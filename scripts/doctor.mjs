@@ -373,7 +373,7 @@ await runCheck('Netlify deployment config', () => {
     netlify.includes('NODE_VERSION')
   ) {
     throw new Error(
-      'netlify.toml should rely on package.json engines for Node version selection',
+      'netlify.toml should not define build environment or pin the Node.js version',
     );
   }
 

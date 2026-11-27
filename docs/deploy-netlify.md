@@ -9,15 +9,16 @@ generation.
 Use the Netlify button in the main README, or create a site manually from the
 GitHub repository.
 
-The checked-in `netlify.toml` is the source of truth for the build:
+The checked-in `netlify.toml` is the source of truth for the build. Select a
+Node.js version in Netlify site settings; `package.json` does not pin it.
 
-| Netlify setting   | Value                                     |
-| ----------------- | ----------------------------------------- |
-| Framework         | Next.js                                   |
-| Base directory    | Empty for a standalone repo               |
-| Build command     | `pnpm build`                              |
-| Publish directory | `.next`                                   |
-| Node version      | From package.json `engines.node` (`24.x`) |
+| Netlify setting   | Value                       |
+| ----------------- | --------------------------- |
+| Framework         | Next.js                     |
+| Base directory    | Empty for a standalone repo |
+| Build command     | `pnpm build`                |
+| Publish directory | `.next`                     |
+| Node version      | Netlify site settings       |
 
 If you vendor this starter inside a monorepo, set the Base directory to the
 folder that contains this README. The checked-in `pnpm-workspace.yaml` keeps

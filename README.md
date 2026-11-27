@@ -170,7 +170,7 @@ Use the Deploy on Railway button above to start from the published Generative Me
 
 ### Vercel
 
-Keep the checked-in [`vercel.json`](vercel.json) framework settings. Configure Supabase auth callback URLs with the final Vercel domain or custom domain, then redeploy after changing env values.
+Keep the checked-in [`vercel.json`](vercel.json) framework settings. The starter does not set `engines.node`, so Vercel's Node.js Version setting controls the runtime without being overridden by `package.json`. Configure Supabase auth callback URLs with the final Vercel domain or custom domain, then redeploy after changing env values.
 
 ## Payment mode
 
