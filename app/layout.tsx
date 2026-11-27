@@ -3,7 +3,7 @@ import '@/styles/globals.css';
 
 const title = 'Generative Media Starter';
 const description =
-  'Credit-based generative media app with auth, prepaid credits, and private storage.';
+  'Building a credit-based generative media app with auth, prepaid credits, and private storage, powered by Stripe and Supabase.';
 const socialImageUrl =
   'https://cdn.babysea.live/assets/oss/generative-media-starter-card.png';
 

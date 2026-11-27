@@ -1,7 +1,7 @@
 {
   "name": "generative-media-starter",
   "version": "0.4.1",
-  "description": "Credit-based generative media app with auth, prepaid credits, and private storage.",
+  "description": "Building a credit-based generative media app with auth, prepaid credits, and private storage, powered by Stripe and Supabase.",
   "private": true,
   "license": "Apache-2.0",
   "homepage": "https://generative-media-starter.babysea.live",

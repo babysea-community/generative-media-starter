@@ -4,7 +4,7 @@
 
 # Generative Media Starter
 
-Building a credit-based generative media app auth, prepaid credits, and private storage, powered by Stripe and Supabase.
+Building a credit-based generative media app with auth, prepaid credits, and private storage, powered by Stripe and Supabase.
 
 ### Ship with auth, credits, storage, and AI generation.
 
@@ -152,10 +152,6 @@ Set `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` for production rate 
 
 ## Deployment
 
-### Vercel
-
-Keep the checked-in [`vercel.json`](vercel.json) framework settings. Configure Supabase auth callback URLs with the final Vercel domain or custom domain, then redeploy after changing env values.
-
 ### DigitalOcean
 
 [`.do/deploy.template.yaml`](.do/deploy.template.yaml) defines the DigitalOcean App Platform service, build command, start command, and environment prompts. Add every runtime variable from [`.env.example`](.env.example), set `NEXT_PUBLIC_SITE_URL` to the DigitalOcean or custom domain, and configure Supabase auth callback URLs before production use.
@@ -164,15 +160,19 @@ Keep the checked-in [`vercel.json`](vercel.json) framework settings. Configure S
 
 [`netlify.toml`](netlify.toml) builds with `pnpm build` and the Next.js plugin. Add every runtime variable from [`.env.example`](.env.example), set `NEXT_PUBLIC_SITE_URL`, and validate the deployment with `pnpm run doctor` before promoting it.
 
-### Render
-
-[`render.yaml`](render.yaml) builds with `pnpm build` and runs `pnpm start -- -p $PORT`. Fill the blueprint environment values, set `NEXT_PUBLIC_SITE_URL` to the Render or custom domain, and configure Supabase auth callback URLs before production use.
-
 ### Railway
 
 Use the Deploy on Railway button above to start from the published Generative Media Starter template, or create a new Railway project from the public repository. Add every runtime variable from [`.env.example`](.env.example), set `NEXT_PUBLIC_SITE_URL` to the Railway or custom domain, and configure Supabase auth callback URLs before production use.
 
-### Stripe
+### Render
+
+[`render.yaml`](render.yaml) builds with `pnpm build` and runs `pnpm start -- -p $PORT`. Fill the blueprint environment values, set `NEXT_PUBLIC_SITE_URL` to the Render or custom domain, and configure Supabase auth callback URLs before production use.
+
+### Vercel
+
+Keep the checked-in [`vercel.json`](vercel.json) framework settings. Configure Supabase auth callback URLs with the final Vercel domain or custom domain, then redeploy after changing env values.
+
+## Payment mode
 
 Point Stripe webhooks at `https://your-domain.example.com/api/stripe/webhook` and listen for `checkout.session.completed` plus `checkout.session.async_payment_succeeded`. See [`docs/stripe.md`](docs/stripe.md) for CLI commands and the production webhook checklist.
 
